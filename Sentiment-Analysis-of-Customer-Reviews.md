@@ -40,5 +40,21 @@ Before trying to run the app, make sure you have started docker on your machine.
 To open the HTML webpages, double click on .HTML files or use the live server extension included in VS code.
 When uploading data, the webpage may seem to have finished loading even though the process of processing the newly uploaded data is not finished. Users can see their progress by opening a new tab with the API localhost:3000/new_data and observe how long the API takes to load. When loaded finish with a text that says file has finished processing, users should be able to see that the database has been updated with the new processed data and the webpages have been edited with the changes. Users can filter for the uploaded data by searching for null in generated reply content in the customer review webpage. 
 
+## Front-end 
+Our front-end consist of 
+HTML: index.html, wordcloud.html, customer_reviews.html, upload_csv.html
+JS: dashboard.js, wordcloud.js, customer_review.js, upload_csv.js
+css: styles.css
+
+Reason for this structure:
+1)Breaking down the front-end into multiple HTML and JavaScript files enhances its modularity and maintainability. Each file represents a specific feature or component, making the codebase easier to understand, navigate, and modify. 
+
+2)Organising code into smaller files fosters better collaboration among team members. With clear file organization, multiple people can work on different parts of the application simultaneously, reducing conflicts and enhancing team efficiency. 
+
+3)Multiple HTML and JavaScript files provide a scalable architecture for the project. This approach enables us to organise the codebase effectively and add new features or components without compromising its structure. It also facilitates the incorporation of third-party libraries or frameworks, ensuring that the application remains flexible and adaptable to future changes and enhancements.
+
+
+
+
 
 
