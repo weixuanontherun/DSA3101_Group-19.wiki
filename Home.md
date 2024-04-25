@@ -30,7 +30,7 @@ In our case, the HuggingFace OpenAI GPT-2 model was fine-tuned for responding to
 Prompt engineering refers to the design and optimisation of prompts (inputs) to improve the output of LLMs for specific tasks. Prompt engineering was performed on our fine-tuned model.
 
 ## Our Solution Architecture
-* insert
+[image](image/architecture.jpg)
 
 ## Installation of App
 Before trying to run the app, make sure you have started docker on your machine. To create the two docker containers (database and app), run `docker-compose up`. For faster runs of the fine-tuned pre-trained models, it is advised that you connect the app to a GPU (such that your uploaded data gets processed faster). 
