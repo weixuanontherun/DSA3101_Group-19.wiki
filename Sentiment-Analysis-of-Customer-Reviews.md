@@ -51,11 +51,11 @@ css: styles.css
 
 Reason for this structure:
 
-1)Breaking down the front-end into multiple HTML and JavaScript files enhances its modularity and maintainability. Each file represents a specific feature or component, making the codebase easier to understand, navigate, and modify. 
+1) Breaking down the front-end into multiple HTML and JavaScript files enhances its modularity and maintainability. Each file represents a specific feature or component, making the codebase easier to understand, navigate, and modify. 
 
-2)Organising code into smaller files fosters better collaboration among team members. With clear file organization, multiple people can work on different parts of the application simultaneously, reducing conflicts and enhancing team efficiency. 
+2) Organising code into smaller files fosters better collaboration among team members. With clear file organization, multiple people can work on different parts of the application simultaneously, reducing conflicts and enhancing team efficiency. 
 
-3)Multiple HTML and JavaScript files provide a scalable architecture for the project. This approach enables us to organise the codebase effectively and add new features or components without compromising its structure. It also facilitates the incorporation of third-party libraries or frameworks, ensuring that the application remains flexible and adaptable to future changes and enhancements.
+3) Multiple HTML and JavaScript files provide a scalable architecture for the project. This approach enables us to organise the codebase effectively and add new features or components without compromising its structure. It also facilitates the incorporation of third-party libraries or frameworks, ensuring that the application remains flexible and adaptable to future changes and enhancements.
 
 
 
@@ -71,7 +71,7 @@ Our web application's structure is laid out in HTML across four main files:
 - customer_reviews.html: Displays customer reviews and feedback.
 - upload_csv.html: Provides the interface for users to upload CSV files.
 
-These HTML files are interconnected through navigational links, usually in a menu or sidebar, allowing users to click and move between the different segments of the application.
+These HTML files are interconnected through navigational links, usually in a menu or sidebar, allowing our users to click and move between the different segments of the application.
 
 ### CSS 
 
@@ -88,7 +88,7 @@ Each HTML file is associated with a corresponding JavaScript file that dictates 
 - dashboard.js: Linked to index.html, this script might handle dynamic widgets or data summaries on the dashboard.
 - wordcloud.js: This script is utilized in wordcloud.html to generate and control word cloud visualizations from user data.
 - customer_review.js: Associated with customer_reviews.html, it likely manages searching, filtering, and sorting functionalities within the customer reviews table.
-- upload_csv.js: Tied to upload_csv.html, it handles the file selection, upload process, feedback, and error messaging.
+- upload_csv.js: Linked to upload_csv.html, it handles the file selection, upload process, feedback, and error messaging.
 
 The inclusion of each JavaScript file is at the bottom of the <body> section of its corresponding HTML page using a <script src="..."> tag.
 
