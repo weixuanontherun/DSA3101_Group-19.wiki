@@ -42,8 +42,11 @@ When uploading data, the webpage may seem to have finished loading even though t
 
 ## Front-end 
 Our front-end consist of 
+
 HTML: index.html, wordcloud.html, customer_reviews.html, upload_csv.html
+
 JS: dashboard.js, wordcloud.js, customer_review.js, upload_csv.js
+
 css: styles.css
 
 Reason for this structure:
