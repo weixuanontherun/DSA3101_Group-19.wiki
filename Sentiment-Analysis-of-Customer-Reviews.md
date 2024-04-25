@@ -47,6 +47,7 @@ JS: dashboard.js, wordcloud.js, customer_review.js, upload_csv.js
 css: styles.css
 
 Reason for this structure:
+
 1)Breaking down the front-end into multiple HTML and JavaScript files enhances its modularity and maintainability. Each file represents a specific feature or component, making the codebase easier to understand, navigate, and modify. 
 
 2)Organising code into smaller files fosters better collaboration among team members. With clear file organization, multiple people can work on different parts of the application simultaneously, reducing conflicts and enhancing team efficiency. 
