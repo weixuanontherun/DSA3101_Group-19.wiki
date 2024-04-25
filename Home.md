@@ -1,7 +1,7 @@
 # Sentiment Analysis of Customer Feedback
 
 ## Introduction
-*Insert intro
+This project streamlines the process of analysing customer feedback through the use of various Natural Language Processing (NLP) techniques. It will also allow users to overcome the limitations of manual analysis, which is typically time-consuming and error-prone.
 
 ## Features
 Our project consists of 3 main features that builds on existing HuggingFace models.
@@ -9,7 +9,7 @@ Our project consists of 3 main features that builds on existing HuggingFace mode
 HuggingFace is an open-source library that contains a large library of pre-trained models for NLP tasks. We chose to use HuggingFace's pre-trained models as they allow users to leverage transfer learning without the need to train from scratch, significant reducing the time and effort required for model development.
 
 ### Sentiment Analysis
-Sentiment analysis is an Natural Language Processing (NLP) technique that analyses the emotional tone in a piece of text, typically classifying it into positive, negative, or neutral. Apart from customer reviews, applications of sentiment analysis can extend to other sectors such as social media monitoring and market research.
+Sentiment analysis is an NLP technique that analyses the emotional tone in a piece of text, typically classifying it into positive, negative, or neutral. Apart from customer reviews, applications of sentiment analysis can extend to other sectors such as social media monitoring and market research.
 
 Our algorithm fine-tunes the existing HuggingFace DistilBERT model based on pre-labelled, domain-specific data (i.e. banking), allowing it to perform better in our use case. Sentiment analysis allows us to classify reviews into positive or negative without the need for manual labelling.
 
@@ -30,6 +30,7 @@ In our case, the HuggingFace OpenAI GPT-2 model was fine-tuned for responding to
 Prompt engineering refers to the design and optimisation of prompts (inputs) to improve the output of LLMs for specific tasks. Prompt engineering was performed on our fine-tuned model.
 
 ## Our Solution Architecture
+* insert
 
 ## Installation of App
 Before trying to run the app, make sure you have started docker on your machine. To create the two docker containers (database and app), run `docker-compose up`. For faster runs of the fine-tuned pre-trained models, it is advised that you connect the app to a GPU (such that your uploaded data gets processed faster). 
