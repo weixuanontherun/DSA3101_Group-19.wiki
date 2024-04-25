@@ -11,8 +11,10 @@
 
 ### GPT for Review Reply
 
-### Our Solution Architecture
+## Our Solution Architecture
 
-### Installation of App
+## Installation of App
 
-### Usage of App 
+## Usage of App 
+
+
