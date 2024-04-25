@@ -62,7 +62,7 @@ Reason for this structure:
 
 How the different components of our frontend work together:
 
-## HTML 
+### HTML 
 
 Our web application's structure is laid out in HTML across four main files:
 
@@ -73,7 +73,7 @@ Our web application's structure is laid out in HTML across four main files:
 
 These HTML files are interconnected through navigational links, usually in a menu or sidebar, allowing users to click and move between the different segments of the application.
 
-## CSS 
+### CSS 
 
 - styles.css: This one CSS file gives a universal look and feel to our web application. It is linked within the <head> section of each HTML file, ensuring consistent styling across:
 
@@ -81,7 +81,7 @@ These HTML files are interconnected through navigational links, usually in a men
   - The navigation elements.
   - Buttons, forms, and tables found within the index.html, wordcloud.html, customer_reviews.html, and upload_csv.html.
 
-## JavaScript
+### JavaScript
 
 Each HTML file is associated with a corresponding JavaScript file that dictates its behavior:
 
