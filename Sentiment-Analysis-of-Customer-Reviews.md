@@ -85,7 +85,7 @@ These HTML files are interconnected through navigational links, usually in a men
 
 Each HTML file is associated with a corresponding JavaScript file that dictates its behavior:
 
-- dashboard.js: Linked to index.html, this script might handle dynamic widgets or data summaries on the dashboard.
+- dashboard.js: Linked to index.html, this script handles data summaries on the dashboard.
 - wordcloud.js: This script is utilized in wordcloud.html to generate and control word cloud visualizations from user data.
 - customer_review.js: Associated with customer_reviews.html, it likely manages searching, filtering, and sorting functionalities within the customer reviews table.
 - upload_csv.js: Linked to upload_csv.html, it handles the file selection, upload process, feedback, and error messaging.
