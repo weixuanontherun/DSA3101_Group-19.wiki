@@ -20,3 +20,9 @@ Our final model makes use of keyword extraction to identify areas of satisfactio
 GPTs, or generative pre-trained transformers, are general-purpose language prediction models that uses deep learning for tasks such as language translation, document summarisation, and text generation.
 
 In our case, the HuggingFace OpenAI GPT-2 model was fine-tuned for responding to customer reviews (text generation). Ideally, the automatic generation of responses would allow the organisation to reduce time and labour costs, so that they would be able to focus on other areas of higher priority.
+
+#### Prompt Engineering
+Prompt engineering refers to the design and optimisation of prompts (inputs) to improve the output of LLMs for specific tasks. Prompt engineering was performed on our fine-tuned model.
+
+## Our Solution Architecture
+![architecture](https://github.com/weixuanontherun/DSA3101_Group-19/assets/136544340/85db24e4-bcee-4511-9620-a54763b9cc3d)
